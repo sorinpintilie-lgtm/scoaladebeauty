@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
-import { Inter, Playfair_Display } from 'next/font/google';
+import { Sora, Cormorant_Garamond } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import PromoBar from '@/components/PromoBar';
 
-const inter = Inter({ subsets: ['latin-ext'], variable: '--font-sans' });
-const playfair = Playfair_Display({ subsets: ['latin-ext'], variable: '--font-serif' });
+const sora = Sora({ subsets: ['latin-ext'], variable: '--font-sans', weight: ['400', '500', '600', '700'] });
+const cormorant = Cormorant_Garamond({ subsets: ['latin-ext'], variable: '--font-serif', weight: ['500', '600', '700'] });
 
 export const metadata: Metadata = {
   title: 'Școala de Beauty - by Gabriel Gheorghiță',
@@ -20,7 +20,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ro" className="scroll-smooth dark">
-      <body className={`${inter.variable} ${playfair.variable} font-sans antialiased`}>
+      <body className={`${sora.variable} ${cormorant.variable} font-sans antialiased`}>
         <PromoBar />
         <Navbar />
         <main>{children}</main>
