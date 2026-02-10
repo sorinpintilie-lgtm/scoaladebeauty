@@ -13,9 +13,9 @@ export default function AbonamentePage() {
         <h1 className="font-serif text-4xl text-center">Alege abonamentul potrivit pentru salonul tău.</h1>
         <p className="text-muted text-center mt-3">Acces la cursuri video premium, protocoale clare și resurse practice pentru cosmeticieni.</p>
 
-        <div className="mt-6 card p-5 md:p-6">
-          <div className="grid md:grid-cols-3 gap-4 text-sm">
-            <article className="rounded-xl bg-[color-mix(in_oklab,var(--card)_95%,transparent)] px-4 py-3">
+        <div className="mt-6 card p-4 md:p-6">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4 text-sm">
+            <article className="rounded-xl bg-[color-mix(in_oklab,var(--card)_95%,transparent)] px-3 md:px-4 py-3 col-span-2 md:col-span-1">
               <p className="font-semibold">Facturare simplă</p>
               <p className="text-muted mt-1">Se emite factură automat. Planul se poate schimba în orice moment.</p>
             </article>
@@ -36,8 +36,8 @@ export default function AbonamentePage() {
           <p className="text-sm text-muted mt-1">Accesul disponibil în platformă se actualizează imediat, în funcție de plan.</p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-5 mt-8">
-          <article className="card p-6 flex flex-col">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5 mt-8">
+          <article className="card p-4 md:p-6 flex flex-col col-span-2 md:col-span-1">
             <span className="pill">Acces de bază</span>
             <h2 className="font-serif text-2xl">Free</h2>
             <p className="text-muted mt-2">0 lei/lună</p>
@@ -50,7 +50,7 @@ export default function AbonamentePage() {
             </ul>
             <button onClick={() => { setPlan('free'); setUser(getUser()); }} className="btn-secondary mt-auto self-center">Activează Free</button>
           </article>
-          <article className="card p-6 flex flex-col">
+          <article className="card p-4 md:p-6 flex flex-col">
             <span className="pill">Pentru început</span>
             <h2 className="font-serif text-2xl">Entry</h2>
             <p className="text-muted mt-2">99 lei/lună</p>
@@ -63,7 +63,7 @@ export default function AbonamentePage() {
             </ul>
             <button onClick={() => { setPlan('entry'); setUser(getUser()); }} className="btn-primary mt-auto self-center">Activează Entry</button>
           </article>
-          <article className="card p-6 flex flex-col">
+          <article className="card p-4 md:p-6 flex flex-col">
             <span className="pill">Recomandat</span>
             <h2 className="font-serif text-2xl">Pro</h2>
             <p className="text-muted mt-2">199 lei/lună</p>

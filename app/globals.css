@@ -49,12 +49,22 @@ a {
 }
 
 .container-main {
-  width: min(1200px, 100% - 2rem);
+  width: min(1200px, 100% - 1rem);
   margin-inline: auto;
 }
 
 .section-main {
-  padding-block: 4rem;
+  padding-block: 2.75rem;
+}
+
+@media (min-width: 768px) {
+  .container-main {
+    width: min(1200px, 100% - 2rem);
+  }
+
+  .section-main {
+    padding-block: 4rem;
+  }
 }
 
 .card {

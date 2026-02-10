@@ -30,8 +30,8 @@ export default function AcademyCatalog({ lessons }: AcademyCatalogProps) {
 
   return (
     <>
-      <div className="card p-4 md:p-5 mt-8">
-        <div className="grid md:grid-cols-[1fr_auto] gap-3">
+      <div className="card p-3 md:p-5 mt-6 md:mt-8">
+        <div className="grid md:grid-cols-[1fr_auto] gap-2 md:gap-3">
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -46,23 +46,23 @@ export default function AcademyCatalog({ lessons }: AcademyCatalogProps) {
         </div>
       </div>
 
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+      <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 mt-6 md:mt-8">
         {filtered.map((lesson) => (
           (() => {
             const locked = plan === 'free' || (plan === 'entry' && lesson.level === 'pro');
 
             return (
-              <Link key={lesson.id} href={`/academy/${lesson.slug}`} className="card p-5 block hover:shadow-xl transition-shadow relative overflow-hidden">
+              <Link key={lesson.id} href={`/academy/${lesson.slug}`} className="card p-3 md:p-5 block hover:shadow-xl transition-shadow relative overflow-hidden">
             <div className="flex items-center justify-between gap-3">
               <span className="pill">{lesson.level.toUpperCase()}</span>
               <span className="text-xs text-muted">{Math.round(lesson.durationSec / 60)} min</span>
             </div>
 
-            <h3 className="mt-3 text-xl font-semibold">{lesson.title}</h3>
+            <h3 className="mt-2 md:mt-3 text-base md:text-xl font-semibold leading-snug">{lesson.title}</h3>
             <p className="text-muted mt-2">{lesson.category}</p>
 
-            <div className="mt-4 border border-subtle rounded-xl p-4 bg-card relative h-32 overflow-hidden">
-              <p className="text-sm text-muted leading-6">
+            <div className="mt-3 border border-subtle rounded-xl p-3 md:p-4 bg-card relative h-24 md:h-32 overflow-hidden">
+              <p className="text-xs md:text-sm text-muted leading-5 md:leading-6">
                 {lesson.description} Protocolul include pași clari, ordine de aplicare, observații pentru cazuri dificile și
                 recomandări de produse complementare pentru rezultate constante în salon.
               </p>
@@ -78,7 +78,7 @@ export default function AcademyCatalog({ lessons }: AcademyCatalogProps) {
               </div>
             ) : null}
 
-            <div className="mt-3 flex items-center justify-between text-sm">
+            <div className="mt-2 md:mt-3 flex items-center justify-between text-xs md:text-sm">
               <span className="text-muted">{locked ? 'Preview disponibil' : 'Acces complet activ'}</span>
               <span className="font-semibold">Accesează</span>
             </div>

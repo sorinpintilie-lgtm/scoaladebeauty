@@ -66,7 +66,7 @@ export default function ShopCatalog({ products }: ShopCatalogProps) {
 
   return (
     <>
-      <div className="card p-4 md:p-5 mt-8">
+      <div className="card p-3 md:p-5 mt-6 md:mt-8">
         <div className="grid md:grid-cols-[1fr_auto] gap-3">
           <input
             value={query}
@@ -83,8 +83,8 @@ export default function ShopCatalog({ products }: ShopCatalogProps) {
         </div>
       </div>
 
-      <div className="mt-6 grid lg:grid-cols-[0.85fr_2.15fr] gap-6 items-start">
-        <aside className="card p-5 sticky top-28">
+      <div className="mt-5 md:mt-6 grid lg:grid-cols-[0.85fr_2.15fr] gap-4 md:gap-6 items-start">
+        <aside className="card p-4 md:p-5 sticky top-24 md:top-28">
 
           <div className="space-y-5 text-sm">
             <div>
@@ -146,13 +146,13 @@ export default function ShopCatalog({ products }: ShopCatalogProps) {
           </div>
         </aside>
 
-      <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+      <div className="grid grid-cols-2 xl:grid-cols-3 gap-3 md:gap-6">
         {filtered.map((product) => (
           <article key={product.id} className="card overflow-hidden hover:shadow-xl transition-shadow h-full flex flex-col">
             <Link href={`/shop/${product.id}`} className="block">
               <img src={product.image} alt={product.name} className="w-full h-56 object-cover" />
             </Link>
-            <div className="p-5 flex-1 flex flex-col">
+            <div className="p-3 md:p-5 flex-1 flex flex-col">
               <div className="flex items-center justify-between gap-3">
                 <span className="pill">{product.tag}</span>
                 <button
@@ -162,8 +162,8 @@ export default function ShopCatalog({ products }: ShopCatalogProps) {
                   {favorites[product.id] ? '★' : '☆'}
                 </button>
               </div>
-              <h3 className="mt-3 text-xl font-semibold">{product.name}</h3>
-              <div className="text-muted mt-2 relative h-16 overflow-hidden">
+              <h3 className="mt-2 md:mt-3 text-base md:text-xl font-semibold leading-snug">{product.name}</h3>
+              <div className="text-muted mt-2 relative h-14 md:h-16 overflow-hidden">
                 <p>{product.shortDesc}</p>
                 <div className="absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-[var(--card)] via-[color-mix(in_oklab,var(--card)_92%,transparent)] to-transparent" />
               </div>
@@ -173,7 +173,7 @@ export default function ShopCatalog({ products }: ShopCatalogProps) {
                 <span className="pill capitalize">{product.type}</span>
                 <span className="pill">{product.formatMl} ml</span>
               </div>
-              <p className="text-xs text-muted mt-2">Potrivit pentru: {product.concerns.join(', ')}</p>
+              <p className="text-[11px] md:text-xs text-muted mt-2">Potrivit pentru: {product.concerns.join(', ')}</p>
 
               <p className="mt-4 font-semibold">{formatPrice(product.price)}</p>
               <div className="mt-auto pt-4 flex justify-end">

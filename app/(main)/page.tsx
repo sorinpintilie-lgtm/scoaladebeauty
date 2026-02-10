@@ -10,33 +10,33 @@ export default function HomePage() {
 
   return (
     <div>
-      <section className="section-main pt-6">
+      <section className="section-main pt-4 md:pt-6">
         <div className="container-main">
-          <div className="grid lg:grid-cols-[1.05fr_0.95fr] gap-8 lg:gap-10 items-center">
-            <div className="card p-7 md:p-9 lg:p-10">
+          <div className="grid lg:grid-cols-[1.05fr_0.95fr] gap-4 md:gap-8 lg:gap-10 items-center">
+            <div className="card p-5 md:p-9 lg:p-10">
               <span className="pill">ȘcoalaDeBeauty.ro by Gabriel Gheorghiță</span>
-              <h1 className="font-serif text-4xl md:text-6xl leading-tight mt-5">Platformă premium pentru cosmeticieni care vor rezultate vizibile.</h1>
-              <p className="text-muted mt-5 text-lg">Tutoriale video premium, protocoale aplicate în salon, checklist-uri și recomandări de produse integrate direct în lecții.</p>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <h1 className="font-serif text-3xl md:text-6xl leading-tight mt-3 md:mt-5">Platforma educațională premium pentru profesioniștii în cosmetologie din România</h1>
+              <p className="text-muted mt-3 md:mt-5 text-base md:text-lg">Tutoriale video premium, protocoale aplicate în salon, checklist-uri și recomandări de produse integrate direct în lecții.</p>
+              <div className="mt-5 md:mt-8 flex flex-wrap gap-2 md:gap-3">
                 <Link href="/abonamente" className="btn-primary">Vezi abonamentele</Link>
                 <Link href="/academy" className="btn-secondary">Accesează o lecție gratuită</Link>
               </div>
             </div>
 
-            <div className="relative card p-3 overflow-hidden">
+            <div className="relative card p-2 md:p-3 overflow-hidden">
               <img
                 src="/beauty-portrait-of-laughing-beautiful-half-naked-w-2026-01-08-02-00-03-utc.jpg"
                 alt="Model într-un cadru de beauty"
-                className="w-full h-[520px] lg:h-[600px] object-cover object-center rounded-2xl scale-x-[-1]"
+                className="w-full h-[380px] sm:h-[460px] lg:h-[600px] object-cover object-center rounded-2xl scale-x-[-1]"
               />
             </div>
           </div>
         </div>
       </section>
 
-      <section className="pt-2 pb-3">
-        <div className="container-main grid md:grid-cols-3 gap-5">
-          <article className="card p-6 h-full flex flex-col">
+      <section className="pt-1 pb-2">
+        <div className="container-main grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
+          <article className="card p-4 md:p-6 h-full flex flex-col col-span-2 md:col-span-1">
             <h3 className="font-serif text-2xl">3 lecții recomandate</h3>
             <ul className="mt-4 space-y-2 text-muted">
               <li>• Cum se aplică corect o mască de față, pas cu pas</li>
@@ -49,7 +49,7 @@ export default function HomePage() {
               className="mt-auto pt-4 w-full h-44 object-cover object-center rounded-xl"
             />
           </article>
-          <article className="card p-6 h-full flex flex-col">
+          <article className="card p-4 md:p-6 h-full flex flex-col">
             <h3 className="font-serif text-2xl">Acces simplu la lecțiile complete</h3>
             <p className="text-muted mt-4">Lecția pornește instant, iar pentru continuare poți activa rapid un plan potrivit nevoilor tale.</p>
             <img
@@ -58,7 +58,7 @@ export default function HomePage() {
               className="mt-auto pt-4 w-full h-44 object-cover object-center rounded-xl"
             />
           </article>
-          <article className="card p-6 h-full flex flex-col">
+          <article className="card p-4 md:p-6 h-full flex flex-col">
             <h3 className="font-serif text-2xl">Recomandări utile pentru acasă</h3>
             <p className="text-muted mt-4">Recomandări de produse sub fiecare lecție, cu combinații utile pentru rezultate mai rapide și rutine complete.</p>
             <img
@@ -70,17 +70,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="pt-1 pb-8">
-        <div className="container-main grid md:grid-cols-3 gap-3">
-          <article className="card p-5 text-center">
+      <section className="pt-1 pb-6 md:pb-8">
+        <div className="container-main grid grid-cols-3 gap-2 md:gap-3">
+          <article className="card p-3 md:p-5 text-center">
             <p className="text-3xl font-semibold">12+</p>
             <p className="text-sm text-muted mt-1">Lecții practice structurate</p>
           </article>
-          <article className="card p-5 text-center">
+          <article className="card p-3 md:p-5 text-center">
             <p className="text-3xl font-semibold">9+</p>
             <p className="text-sm text-muted mt-1">Produse profesionale recomandate</p>
           </article>
-          <article className="card p-5 text-center">
+          <article className="card p-3 md:p-5 text-center">
             <p className="text-3xl font-semibold">3</p>
               <p className="text-sm text-muted mt-1">Niveluri de învățare: Gratuit, Entry, Pro</p>
           </article>
@@ -137,7 +137,7 @@ export default function HomePage() {
             <Link href="/academy" className="text-muted">Vezi toate →</Link>
           </div>
           <div className="relative">
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
               {featuredLessons.map((lesson) => (
                 <LessonCard key={lesson.id} lesson={lesson} />
               ))}
@@ -153,7 +153,7 @@ export default function HomePage() {
             <Link href="/shop" className="text-muted">Vezi shop →</Link>
           </div>
           <div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
               {featuredProducts.map((product) => (
                 <article key={product.id} className="card overflow-hidden hover:shadow-xl transition-shadow h-full flex flex-col">
                   <Link href={`/shop/${product.id}`} className="block">

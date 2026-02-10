@@ -30,10 +30,10 @@ export default function ResourcesHub({ resources }: ResourcesHubProps) {
   }, [activeResource, checked]);
 
   return (
-    <div className="mt-8 grid lg:grid-cols-[0.85fr_1.15fr] gap-6">
-      <aside className="card p-5 h-fit">
+    <div className="mt-6 md:mt-8 grid lg:grid-cols-[0.85fr_1.15fr] gap-4 md:gap-6">
+      <aside className="card p-4 md:p-5 h-fit">
         <h2 className="font-serif text-2xl">Bibliotecă resurse</h2>
-        <div className="mt-4 space-y-3">
+        <div className="mt-3 md:mt-4 space-y-2 md:space-y-3">
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -47,11 +47,11 @@ export default function ResourcesHub({ resources }: ResourcesHubProps) {
           </div>
         </div>
 
-        <div className="mt-5 space-y-3 max-h-[460px] overflow-y-auto pr-1">
+        <div className="mt-4 md:mt-5 space-y-2 md:space-y-3 max-h-[460px] overflow-y-auto pr-1">
           {filtered.map((resource) => (
             <button
               key={resource.id}
-              className={`w-full text-left border border-subtle rounded-xl p-4 transition ${activeResource?.id === resource.id ? 'bg-card shadow-sm' : ''}`}
+                className={`w-full text-left border border-subtle rounded-xl p-3 md:p-4 transition ${activeResource?.id === resource.id ? 'bg-card shadow-sm' : ''}`}
               onClick={() => setActiveId(resource.id)}
             >
               <p className="text-xs text-muted">{resource.level.toUpperCase()} · Update {resource.updatedAt}</p>
@@ -64,7 +64,7 @@ export default function ResourcesHub({ resources }: ResourcesHubProps) {
         </div>
       </aside>
 
-      <section className="card p-6">
+      <section className="card p-4 md:p-6">
         {activeResource ? (
           <>
             <div className="flex items-start justify-between gap-4">
@@ -102,7 +102,7 @@ export default function ResourcesHub({ resources }: ResourcesHubProps) {
               })}
             </div>
 
-            <div className="mt-6 grid md:grid-cols-2 gap-4">
+            <div className="mt-5 grid grid-cols-2 gap-3 md:gap-4">
               <article className="border border-subtle rounded-xl p-4">
                 <p className="font-semibold">Notițe pentru echipă</p>
                 <p className="text-sm text-muted mt-2">Folosește această resursă în onboarding-ul noilor colege și în auditul lunar intern.</p>
