@@ -114,8 +114,16 @@ a {
   background: color-mix(in oklab, var(--accent) 88%, #efe0cd);
   color: #fffdf8;
   border-radius: 9999px;
-  padding: 0.75rem 1.5rem;
-  font-weight: 600;
+  padding: 0.56rem 1rem;
+  font-size: 0.92rem;
+  line-height: 1.2;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
+  text-align: center;
   box-shadow: 0 8px 18px rgba(129, 84, 52, 0.2);
   transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;
 }
@@ -130,8 +138,16 @@ a {
   border: 1px solid color-mix(in oklab, var(--accent) 42%, #ccb08f);
   color: color-mix(in oklab, var(--accent) 76%, #835e3d);
   border-radius: 9999px;
-  padding: 0.75rem 1.5rem;
-  font-weight: 600;
+  padding: 0.56rem 1rem;
+  font-size: 0.92rem;
+  line-height: 1.2;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
+  text-align: center;
   background: color-mix(in oklab, var(--card) 97%, transparent);
   transition: all .2s ease;
 }
@@ -154,13 +170,26 @@ a {
 }
 
 .pill {
-  padding: .25rem .75rem;
+  padding: .2rem .58rem;
   border-radius: 9999px;
-  font-size: .75rem;
-  font-weight: 600;
+  font-size: .68rem;
+  font-weight: 500;
   background: color-mix(in oklab, var(--accent) 13%, #fff8ef);
   color: color-mix(in oklab, var(--accent) 82%, #715133);
   border: none;
+}
+
+@media (min-width: 768px) {
+  .btn-primary,
+  .btn-secondary {
+    padding: 0.68rem 1.2rem;
+    font-size: 0.95rem;
+  }
+
+  .pill {
+    padding: .24rem .7rem;
+    font-size: .73rem;
+  }
 }
 
 html.dark .pill,

@@ -13,17 +13,17 @@ export default function HomePage() {
       <section className="section-main pt-4 md:pt-6">
         <div className="container-main">
           <div className="grid grid-cols-2 lg:grid-cols-[1.05fr_0.95fr] gap-2 md:gap-8 lg:gap-10 items-center">
-            <div className="card p-5 md:p-9 lg:p-10">
-              <span className="pill">ȘcoalaDeBeauty.ro by Gabriel Gheorghiță</span>
+            <div className="card p-4 md:p-9 lg:p-10 min-w-0">
+              <span className="pill !text-[10px] md:!text-xs">ȘcoalaDeBeauty.ro by Gabriel Gheorghiță</span>
               <h1 className="font-serif text-xl sm:text-2xl md:text-6xl leading-tight mt-2 md:mt-5">Platforma educațională premium pentru profesioniștii în cosmetologie din România</h1>
               <p className="text-muted mt-2 md:mt-5 text-sm md:text-lg">Tutoriale video premium, protocoale aplicate în salon, checklist-uri și recomandări de produse integrate direct în lecții.</p>
-              <div className="mt-3 md:mt-8 flex flex-wrap gap-2 md:gap-3">
-                <Link href="/abonamente" className="btn-primary">Vezi abonamentele</Link>
-                <Link href="/academy" className="btn-secondary">Accesează o lecție gratuită</Link>
+              <div className="mt-3 md:mt-8 flex flex-wrap gap-2 md:gap-3 items-start">
+                <Link href="/abonamente" className="btn-primary !text-sm !px-3.5 !py-2 whitespace-nowrap">Vezi abonamentele</Link>
+                <Link href="/academy" className="btn-secondary !text-sm !px-3.5 !py-2 whitespace-nowrap">Accesează o lecție gratuită</Link>
               </div>
             </div>
 
-            <div className="relative card p-2 md:p-3 overflow-hidden">
+            <div className="relative card p-2 md:p-3 overflow-hidden min-w-0">
               <img
                 src="/beauty-portrait-of-laughing-beautiful-half-naked-w-2026-01-08-02-00-03-utc.jpg"
                 alt="Model într-un cadru de beauty"
