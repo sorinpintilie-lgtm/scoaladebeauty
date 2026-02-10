@@ -20,9 +20,9 @@ export default function HomePage() {
                 <span className="hidden md:inline">Platforma educațională premium pentru profesioniștii în cosmetologie din România</span>
               </h1>
               <p className="text-muted mt-2 md:mt-5 text-sm md:text-lg text-justify">Tutoriale video premium, protocoale aplicate în salon, liste de verificare și recomandări de produse integrate direct în lecții.</p>
-              <div className="mt-3 md:mt-8 grid grid-cols-1 gap-2 items-start">
-                <Link href="/abonamente" className="btn-primary !text-sm !px-3 !py-2 w-full whitespace-nowrap">Vezi abonamente</Link>
-                <Link href="/shop" className="btn-secondary !text-sm !px-3 !py-2 w-full whitespace-nowrap">
+              <div className="mt-3 md:mt-8 grid grid-cols-1 gap-2 lg:flex lg:flex-wrap lg:gap-3 items-start">
+                <Link href="/abonamente" className="btn-primary !text-sm !px-3 !py-2 w-full lg:w-auto whitespace-nowrap">Vezi abonamente</Link>
+                <Link href="/shop" className="btn-secondary !text-sm !px-3 !py-2 w-full lg:w-auto whitespace-nowrap">
                   Vezi produse
                 </Link>
               </div>
