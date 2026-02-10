@@ -87,13 +87,13 @@ export default function DesprePage() {
 
   return (
     <div>
-      <section className="section-main pb-6">
-        <div className="container-main grid lg:grid-cols-[1.05fr_0.95fr] gap-8 items-center">
+      <section className="section-main pb-4 md:pb-6">
+        <div className="container-main grid grid-cols-2 lg:grid-cols-[1.05fr_0.95fr] gap-3 md:gap-8 items-center">
           <div className="relative max-w-[460px] xl:max-w-[500px] mx-auto w-full">
             <img
               src="/headshot.png"
               alt="Gabriel Gheorghiță"
-              className="w-full rounded-3xl border-subtle object-cover object-center h-[760px]"
+              className="w-full rounded-3xl border-subtle object-cover object-center h-[520px] sm:h-[620px] md:h-[760px]"
             />
             <div className="absolute inset-x-4 bottom-4 rounded-2xl bg-[color-mix(in_oklab,var(--card)_82%,black_18%)] border border-subtle p-4 backdrop-blur-sm">
               <p className="text-xs uppercase tracking-[0.18em] text-muted">Fondator</p>
@@ -103,15 +103,15 @@ export default function DesprePage() {
 
           <div>
             <span className="pill">Despre Gabriel Gheorghiță</span>
-            <h1 className="font-serif text-4xl md:text-5xl mt-4 leading-tight">
+            <h1 className="font-serif text-2xl md:text-5xl mt-3 md:mt-4 leading-tight">
               Cosmetician și educator cu focus pe performanță reală în cabinet
             </h1>
-            <p className="text-muted mt-4 leading-7">
+            <p className="text-muted mt-3 md:mt-4 leading-6 md:leading-7 text-sm md:text-base">
               Gabriel Gheorghiță este recunoscut pentru stilul său de predare clar, practic și orientat pe rezultate măsurabile.
               Formarea pe care o oferă pune accent pe tehnică corectă, coerență între pași și adaptare responsabilă la nevoile
               fiecărei cliente.
             </p>
-            <p className="text-muted mt-3 leading-7">
+            <p className="text-muted mt-2 md:mt-3 leading-6 md:leading-7 text-sm md:text-base">
               În activitatea sa, combină experiența directă din cabinet cu un cadru educațional modern, construit pentru
               profesioniști care își doresc evoluție reală, standardizare și încredere în deciziile de tratament.
             </p>
@@ -119,30 +119,30 @@ export default function DesprePage() {
         </div>
       </section>
 
-      <section className="pt-2 pb-10">
-        <div className="container-main grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <article className="card p-5 text-center">
+      <section className="pt-1 md:pt-2 pb-7 md:pb-10">
+        <div className="container-main grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+          <article className="card p-3 md:p-5 text-center">
             <p className="text-3xl font-semibold">10+ ani</p>
             <p className="text-sm text-muted mt-1">Experiență în cosmetică profesională</p>
           </article>
-          <article className="card p-5 text-center">
+          <article className="card p-3 md:p-5 text-center">
             <p className="text-3xl font-semibold">1000+</p>
             <p className="text-sm text-muted mt-1">Ore de practică și formare</p>
           </article>
-          <article className="card p-5 text-center">
+          <article className="card p-3 md:p-5 text-center">
             <p className="text-3xl font-semibold">50+</p>
             <p className="text-sm text-muted mt-1">Workshopuri și sesiuni dedicate</p>
           </article>
-          <article className="card p-5 text-center">
+          <article className="card p-3 md:p-5 text-center">
             <p className="text-3xl font-semibold">100%</p>
             <p className="text-sm text-muted mt-1">Orientare pe aplicabilitate</p>
           </article>
         </div>
       </section>
 
-      <section className="pt-0 pb-10">
-        <div className="container-main grid lg:grid-cols-2 gap-6 items-stretch">
-          <article className="card p-6">
+      <section className="pt-0 pb-7 md:pb-10">
+        <div className="container-main grid grid-cols-2 gap-3 md:gap-6 items-stretch">
+          <article className="card p-4 md:p-6">
             <h2 className="font-serif text-3xl">Viziune profesională</h2>
             <p className="text-muted mt-4 leading-7">
               Gabriel promovează o cosmetologie bazată pe rigoare, responsabilitate și respect pentru biologia pielii.
@@ -150,7 +150,7 @@ export default function DesprePage() {
             </p>
           </article>
 
-          <article className="card p-6">
+          <article className="card p-4 md:p-6">
             <h2 className="font-serif text-3xl">Stil de mentorat</h2>
             <p className="text-muted mt-4 leading-7">
               Stilul său este direct, calm și orientat pe clarificarea deciziilor din cabinet. Explică nu doar ce se face,
@@ -225,9 +225,10 @@ export default function DesprePage() {
       </section>
 
       <section className="pt-0 pb-4">
-        <div className="container-main card p-7">
+        <div className="container-main card p-4 md:p-7">
           <h2 className="font-serif text-3xl">Parcurs profesional</h2>
           <div className="relative mt-8">
+            <div className="md:hidden absolute right-2 top-2 bottom-2 w-px bg-[color-mix(in_oklab,var(--accent)_38%,transparent)]" />
             <div className="hidden md:block absolute left-1/2 top-2 bottom-2 w-px bg-[color-mix(in_oklab,var(--accent)_38%,transparent)] -translate-x-1/2" />
 
             <div className="space-y-6">
@@ -264,10 +265,11 @@ export default function DesprePage() {
                       )}
                     </div>
 
-                    <article className="md:hidden rounded-2xl bg-[color-mix(in_oklab,var(--card)_95%,transparent)] p-4">
+                    <article className="md:hidden rounded-2xl bg-[color-mix(in_oklab,var(--card)_95%,transparent)] p-3 pr-8 relative">
+                      <span className="absolute right-[2px] top-1/2 -translate-y-1/2 h-3.5 w-3.5 rounded-full bg-[var(--accent)] shadow-[0_0_0_4px_color-mix(in_oklab,var(--accent)_22%,transparent)]" />
                       <p className="text-sm font-semibold text-[var(--accent)]">{item.year}</p>
                       <p className="font-semibold mt-1">{item.title}</p>
-                      <p className="text-sm text-muted mt-2 leading-7">{item.desc}</p>
+                      <p className="text-sm text-muted mt-2 leading-6">{item.desc}</p>
                     </article>
                   </div>
                 );
