@@ -79,10 +79,19 @@ export default function Navbar() {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <button className="btn-secondary !px-3 !py-2" onClick={toggleTheme} aria-label="Schimbă tema">{dark ? 'Mod luminos' : 'Mod închis'}</button>
-          {user.name ? (
-            <button className="btn-secondary !px-3 !py-2 hidden sm:inline-flex" onClick={() => { logout(); setUser(getUser()); }}>Ieșire din cont</button>
-          ) : (
+          <button className="btn-secondary !px-3 !py-2" onClick={toggleTheme} aria-label="Schimbă tema">
+            {dark ? (
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+            ) : (
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor">
+                <path d="M21 14.2A9 9 0 1 1 9.8 3 7.5 7.5 0 1 0 21 14.2Z" />
+              </svg>
+            )}
+          </button>
+          {user.name ? null : (
             <button className="btn-primary !px-3 !py-2 hidden sm:inline-flex" onClick={() => { loginDemo(); setUser(getUser()); }}>Intră în cont</button>
           )}
           <button
@@ -92,7 +101,15 @@ export default function Navbar() {
             aria-label="Deschide meniul"
             onClick={() => setMobileOpen((v) => !v)}
           >
-            {mobileOpen ? 'Închide' : 'Meniu'}
+            {mobileOpen ? (
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            ) : (
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            )}
           </button>
         </div>
       </div>

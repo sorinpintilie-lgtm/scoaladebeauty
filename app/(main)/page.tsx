@@ -15,13 +15,16 @@ export default function HomePage() {
           <div className="grid grid-cols-2 lg:grid-cols-[1.05fr_0.95fr] gap-2 md:gap-8 lg:gap-10 items-center">
             <div className="card p-4 md:p-9 lg:p-10 min-w-0">
               <span className="hidden md:inline-flex pill !text-[10px] md:!text-xs">ȘcoalaDeBeauty.ro by Gabriel Gheorghiță</span>
-              <h1 className="font-serif text-xl sm:text-2xl md:text-6xl leading-tight mt-2 md:mt-5">Platforma educațională premium pentru profesioniștii în cosmetologie din România</h1>
+              <h1 className="font-serif text-base sm:text-2xl md:text-6xl leading-tight mt-2 md:mt-5">
+                <span className="md:hidden">Educație premium pentru specialiști în cosmetică</span>
+                <span className="hidden md:inline">Platforma educațională premium pentru profesioniștii în cosmetologie din România</span>
+              </h1>
               <p className="text-muted mt-2 md:mt-5 text-sm md:text-lg text-justify">Tutoriale video premium, protocoale aplicate în salon, liste de verificare și recomandări de produse integrate direct în lecții.</p>
               <div className="mt-3 md:mt-8 grid grid-cols-2 gap-2 md:flex md:flex-wrap md:gap-3 items-start">
-                <Link href="/abonamente" className="btn-primary !text-sm !px-3 !py-2 w-full md:w-auto">Vezi abonamentele</Link>
+                <Link href="/abonamente" className="btn-primary !text-sm !px-3 !py-2 w-full md:w-auto whitespace-nowrap">Vezi abonamente</Link>
                 <Link href="/academy" className="btn-secondary !text-sm !px-3 !py-2 w-full md:w-auto">
-                  <span className="md:hidden">Lecție gratuită</span>
-                  <span className="hidden md:inline">Accesează o lecție gratuită</span>
+                  <span className="md:hidden whitespace-nowrap">Vezi produse</span>
+                  <span className="hidden md:inline whitespace-nowrap">Accesează o lecție gratuită</span>
                 </Link>
               </div>
             </div>
