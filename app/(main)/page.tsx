@@ -16,8 +16,8 @@ export default function HomePage() {
             <div className="card p-4 md:p-9 lg:p-10 min-w-0">
               <span className="hidden md:inline-flex pill !text-[10px] md:!text-xs">ȘcoalaDeBeauty.ro by Gabriel Gheorghiță</span>
               <h1 className="font-serif text-2xl sm:text-5xl md:text-6xl leading-tight mt-0 md:mt-5">
-                <span className="md:hidden">Educație premium pentru specialiști în cosmetică</span>
-                <span className="hidden md:inline">Platforma educațională premium pentru profesioniștii în cosmetologie din România</span>
+                <span className="md:hidden">Prima platformă educațională pentru specialiști în cosmetică</span>
+                <span className="hidden md:inline">Prima platformă educațională pentru profesioniștii în cosmetologie din România</span>
               </h1>
               <p className="text-muted mt-2 md:mt-5 text-sm md:text-lg text-justify">Tutoriale video premium, protocoale aplicate în salon, liste de verificare și recomandări de produse integrate direct în lecții.</p>
               <div className="mt-3 md:mt-8 grid grid-cols-1 gap-2 lg:flex lg:flex-wrap lg:gap-3 items-start">

@@ -11,6 +11,11 @@ const cormorant = Cormorant_Garamond({ subsets: ['latin-ext'], variable: '--font
 export const metadata: Metadata = {
   title: 'Școala de Beauty - by Gabriel Gheorghiță',
   description: 'Educație premium pentru cosmeticieni.',
+  icons: {
+    icon: '/logo_v1_scoala_de_beauty.png',
+    shortcut: '/logo_v1_scoala_de_beauty.png',
+    apple: '/logo_v1_scoala_de_beauty.png',
+  },
 };
 
 export default function RootLayout({
