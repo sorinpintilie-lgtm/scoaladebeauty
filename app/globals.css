@@ -6,6 +6,7 @@
 }
 
 :root {
+  --promo-bar-height: 40px;
   --background: #f7f4ef;
   --card: #fffcf8;
   --text: #1e1816;
@@ -39,8 +40,42 @@ body {
 }
 
 body {
+  padding-top: calc(var(--promo-bar-height) + env(safe-area-inset-top));
   background: var(--background);
   color: var(--text);
+}
+
+.promo-bar {
+  height: calc(var(--promo-bar-height) + env(safe-area-inset-top));
+  padding-top: env(safe-area-inset-top);
+  background: #F2B94B;
+  color: #1F2933;
+  border-bottom-color: rgba(31, 41, 51, 0.18);
+  font-weight: 400;
+}
+
+.promo-bar-inner {
+  min-height: var(--promo-bar-height);
+}
+
+.promo-copy {
+  font-weight: 400;
+}
+
+.promo-cta {
+  background: #2F80ED;
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 0.32rem 0.72rem;
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 400;
+  transition: background-color .2s ease;
+}
+
+.promo-cta:hover,
+.promo-cta:focus-visible {
+  background: #256fd1;
 }
 
 a {

@@ -38,7 +38,12 @@ export default function Footer() {
 
         <div className="mt-8 pt-4 border-t border-subtle text-sm text-muted flex flex-col md:flex-row justify-between gap-2">
           <p>© 2026 Școala de Beauty. Toate drepturile rezervate.</p>
-          <p>Built for premium beauty education.</p>
+          <div className="flex items-center gap-2">
+            <span>crafted in the clouds by</span>
+            <a href="https://sky.ro" target="_blank" rel="noreferrer" className="inline-flex items-center">
+              <img src="/skyro-logo.png" alt="sky.ro" className="h-5 w-auto object-contain" />
+            </a>
+          </div>
         </div>
       </div>
     </footer>

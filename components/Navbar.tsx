@@ -40,6 +40,13 @@ export default function Navbar() {
     if (mobileOpen) setVisible(true);
   }, [mobileOpen]);
 
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? 'hidden' : '';
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [mobileOpen]);
+
   const toggleTheme = () => {
     const next = !dark;
     setDark(next);
@@ -57,7 +64,7 @@ export default function Navbar() {
 
   return (
     <>
-    <header className={`border-b border-subtle bg-card/90 backdrop-blur fixed top-0 inset-x-0 z-50 transition-transform duration-300 ${visible ? 'translate-y-0' : '-translate-y-full'}`}>
+    <header className={`border-b border-subtle bg-card/90 backdrop-blur fixed inset-x-0 z-[150] transition-transform duration-300 ${visible ? 'translate-y-0' : '-translate-y-full'}`} style={{ top: 'calc(var(--promo-bar-height) + env(safe-area-inset-top))' }}>
       <div className="container-main h-[72px] md:h-24 flex items-center justify-between gap-3 md:gap-4">
         <Link href="/" className="flex items-center gap-2 md:gap-3 min-w-0" onClick={() => setMobileOpen(false)}>
           <img
@@ -90,36 +97,36 @@ export default function Navbar() {
         </div>
       </div>
 
-      {mobileOpen ? (
-        <div className="md:hidden fixed inset-0 top-[72px] z-50">
-          <button
-            className="absolute inset-0 bg-black/45"
-            aria-label="Închide meniul"
-            onClick={() => setMobileOpen(false)}
-          />
-          <div className="relative h-full w-[86%] max-w-[360px] border-r border-subtle bg-card p-4 overflow-y-auto shadow-2xl">
-            <div className="grid grid-cols-1 gap-2 text-sm">
-              {links.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="rounded-xl px-3 py-2 bg-[color-mix(in_oklab,var(--card)_95%,transparent)]"
-                  onClick={() => setMobileOpen(false)}
-                >
-                  {link.label}
-                </Link>
-              ))}
-              {user.name ? (
-                <button className="btn-secondary !px-3 !py-2 mt-2" onClick={() => { logout(); setUser(getUser()); setMobileOpen(false); }}>Ieșire din cont</button>
-              ) : (
-                <button className="btn-primary !px-3 !py-2 mt-2" onClick={() => { loginDemo(); setUser(getUser()); setMobileOpen(false); }}>Intră în cont</button>
-              )}
-            </div>
-          </div>
-        </div>
-      ) : null}
     </header>
-    <div className="h-[72px] md:h-24" />
+    <div style={{ height: '72px' }} className="md:h-24" />
+
+    <div className={`md:hidden fixed inset-0 z-[190] transition-opacity duration-300 ${mobileOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}>
+      <button
+        className="absolute inset-0 bg-black/55"
+        aria-label="Închide meniul"
+        onClick={() => setMobileOpen(false)}
+      />
+
+      <aside className={`absolute top-0 right-0 h-full w-[86%] max-w-[360px] bg-card border-l border-subtle p-4 overflow-y-auto shadow-2xl transition-transform duration-300 ${mobileOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+        <div className="grid grid-cols-1 gap-2 text-sm mt-16">
+          {links.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className="rounded-xl px-3 py-2 bg-[color-mix(in_oklab,var(--card)_95%,transparent)]"
+              onClick={() => setMobileOpen(false)}
+            >
+              {link.label}
+            </Link>
+          ))}
+          {user.name ? (
+            <button className="btn-secondary !px-3 !py-2 mt-2" onClick={() => { logout(); setUser(getUser()); setMobileOpen(false); }}>Ieșire din cont</button>
+          ) : (
+            <button className="btn-primary !px-3 !py-2 mt-2" onClick={() => { loginDemo(); setUser(getUser()); setMobileOpen(false); }}>Intră în cont</button>
+          )}
+        </div>
+      </aside>
+    </div>
     </>
   );
 }
