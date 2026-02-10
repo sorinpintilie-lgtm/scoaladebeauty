@@ -14,12 +14,15 @@ export default function HomePage() {
         <div className="container-main">
           <div className="grid grid-cols-2 lg:grid-cols-[1.05fr_0.95fr] gap-2 md:gap-8 lg:gap-10 items-center">
             <div className="card p-4 md:p-9 lg:p-10 min-w-0">
-              <span className="pill !text-[10px] md:!text-xs">ȘcoalaDeBeauty.ro by Gabriel Gheorghiță</span>
+              <span className="hidden md:inline-flex pill !text-[10px] md:!text-xs">ȘcoalaDeBeauty.ro by Gabriel Gheorghiță</span>
               <h1 className="font-serif text-xl sm:text-2xl md:text-6xl leading-tight mt-2 md:mt-5">Platforma educațională premium pentru profesioniștii în cosmetologie din România</h1>
-              <p className="text-muted mt-2 md:mt-5 text-sm md:text-lg">Tutoriale video premium, protocoale aplicate în salon, checklist-uri și recomandări de produse integrate direct în lecții.</p>
-              <div className="mt-3 md:mt-8 flex flex-wrap gap-2 md:gap-3 items-start">
-                <Link href="/abonamente" className="btn-primary !text-sm !px-3.5 !py-2 whitespace-nowrap">Vezi abonamentele</Link>
-                <Link href="/academy" className="btn-secondary !text-sm !px-3.5 !py-2 whitespace-nowrap">Accesează o lecție gratuită</Link>
+              <p className="text-muted mt-2 md:mt-5 text-sm md:text-lg text-justify">Tutoriale video premium, protocoale aplicate în salon, liste de verificare și recomandări de produse integrate direct în lecții.</p>
+              <div className="mt-3 md:mt-8 grid grid-cols-2 gap-2 md:flex md:flex-wrap md:gap-3 items-start">
+                <Link href="/abonamente" className="btn-primary !text-sm !px-3 !py-2 w-full md:w-auto">Vezi abonamentele</Link>
+                <Link href="/academy" className="btn-secondary !text-sm !px-3 !py-2 w-full md:w-auto">
+                  <span className="md:hidden">Lecție gratuită</span>
+                  <span className="hidden md:inline">Accesează o lecție gratuită</span>
+                </Link>
               </div>
             </div>
 
@@ -41,7 +44,7 @@ export default function HomePage() {
             <ul className="mt-4 space-y-2 text-muted">
               <li>• Cum se aplică corect o mască de față, pas cu pas</li>
               <li>• Protocol complet pentru pori dilatați și textură neuniformă</li>
-              <li>• Layering corect: active + cremă reparatoare pentru rezultate premium</li>
+              <li>• Aplicare corectă pe straturi: active + cremă reparatoare pentru rezultate premium</li>
             </ul>
             <img
               src="/beauty-portrait-of-young-woman-with-facial-mask-lo-2026-01-08-02-00-18-utc.jpg"
@@ -51,7 +54,7 @@ export default function HomePage() {
           </article>
           <article className="card p-4 md:p-6 h-full flex flex-col">
             <h3 className="font-serif text-2xl">Acces simplu la lecțiile complete</h3>
-            <p className="text-muted mt-4">Lecția pornește instant, iar pentru continuare poți activa rapid un plan potrivit nevoilor tale.</p>
+            <p className="text-muted mt-4 text-justify">Lecția pornește instant, iar pentru continuare poți activa rapid un plan potrivit nevoilor tale.</p>
             <img
               src="/cropped-shot-of-woman-hands-holding-a-pipette-2026-01-09-06-39-29-utc.jpg"
               alt="Aplicare ser cu pipetă"
@@ -60,7 +63,7 @@ export default function HomePage() {
           </article>
           <article className="card p-4 md:p-6 h-full flex flex-col">
             <h3 className="font-serif text-2xl">Recomandări utile pentru acasă</h3>
-            <p className="text-muted mt-4">Recomandări de produse sub fiecare lecție, cu combinații utile pentru rezultate mai rapide și rutine complete.</p>
+            <p className="text-muted mt-4 text-justify">Recomandări de produse sub fiecare lecție, cu combinații utile pentru rezultate mai rapide și rutine complete.</p>
             <img
               src="/hands-of-millennial-diverse-women-show-jar-with-lo-2026-01-09-09-21-27-utc.jpg"
               alt="Prezentare produs pentru îngrijire"
@@ -125,7 +128,7 @@ export default function HomePage() {
               „Am aplicat protocolul exact ca în lecție și am văzut diferențe de la primele 2 ședințe. Clientele revin mai des și au mai multă încredere.”
             </p>
             <p className="mt-3 text-sm text-muted">— Andreea, cosmeticiană, București</p>
-            <Link href="/academy" className="btn-secondary mt-auto inline-flex">Accesează lecțiile recomandate</Link>
+            <Link href="/academy" className="btn-secondary mt-auto inline-flex">Accesează lecțiile sugerate</Link>
           </article>
         </div>
       </section>
@@ -150,7 +153,7 @@ export default function HomePage() {
 
           <div className="flex items-end justify-between gap-4 mb-6 mt-14">
             <h2 className="font-serif text-3xl">Recomandări din lecții</h2>
-            <Link href="/shop" className="text-muted">Vezi shop →</Link>
+            <Link href="/shop" className="text-muted">Vezi produsele →</Link>
           </div>
           <div>
             <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
@@ -195,7 +198,7 @@ export default function HomePage() {
               Conținut video clar, protocoale pas cu pas și produse recomandate pentru rezultate reale în salon.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
-              <Link href="/academy" className="btn-primary">Accesează Academy</Link>
+              <Link href="/academy" className="btn-primary">Accesează cursurile</Link>
               <Link href="/abonamente" className="btn-secondary">Vezi abonamentele</Link>
             </div>
           </div>

@@ -9,7 +9,7 @@ type ShopCatalogProps = {
   products: Product[];
 };
 
-const watchedKeywords = ['pori', 'layering', 'reactiv', 'acnee', 'hidratare'];
+const watchedKeywords = ['pori', 'straturi', 'reactiv', 'acnee', 'hidratare'];
 
 export default function ShopCatalog({ products }: ShopCatalogProps) {
   const [query, setQuery] = useState('');
@@ -159,7 +159,7 @@ export default function ShopCatalog({ products }: ShopCatalogProps) {
                   className="text-sm"
                   onClick={() => setFavorites((prev) => ({ ...prev, [product.id]: !prev[product.id] }))}
                 >
-                  {favorites[product.id] ? '★' : '☆'}
+                  {favorites[product.id] ? 'Favorit activ' : 'Marchează favorit'}
                 </button>
               </div>
               <h3 className="mt-2 md:mt-3 text-base md:text-xl font-semibold leading-snug">{product.name}</h3>

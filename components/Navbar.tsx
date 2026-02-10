@@ -56,9 +56,9 @@ export default function Navbar() {
 
   const links = [
     { href: '/abonamente', label: 'Abonamente' },
-    { href: '/academy', label: 'Academy' },
+    { href: '/academy', label: 'Cursuri' },
     { href: '/resurse', label: 'Resurse' },
-    { href: '/shop', label: 'Shop' },
+    { href: '/shop', label: 'Produse' },
     { href: '/despre', label: 'Despre' },
   ];
 
@@ -79,7 +79,7 @@ export default function Navbar() {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <button className="btn-secondary !px-3 !py-2" onClick={toggleTheme} aria-label="Schimbă tema">{dark ? '☀️' : '🌙'}</button>
+          <button className="btn-secondary !px-3 !py-2" onClick={toggleTheme} aria-label="Schimbă tema">{dark ? 'Mod luminos' : 'Mod închis'}</button>
           {user.name ? (
             <button className="btn-secondary !px-3 !py-2 hidden sm:inline-flex" onClick={() => { logout(); setUser(getUser()); }}>Ieșire din cont</button>
           ) : (
@@ -92,7 +92,7 @@ export default function Navbar() {
             aria-label="Deschide meniul"
             onClick={() => setMobileOpen((v) => !v)}
           >
-            {mobileOpen ? '✕' : '☰'}
+            {mobileOpen ? 'Închide' : 'Meniu'}
           </button>
         </div>
       </div>
